@@ -1,4 +1,4 @@
-name: "mihomo_v2_routing"
+name: "mihomo_routing"
 title: "Build a per-app routed Mihomo subscription (v2)"
 description: "Build a self-hosted Mihomo subscription with per-app routing, fixed identity exits, a landing chain and automatic GitHub Actions rebuilds."
 category: "Work and knowledge"

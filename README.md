@@ -1,5 +1,7 @@
 # mihomo-subscription-builder
 
+[中文版本](README_zh-CN.md) | English
+
 A Muse skill that teaches an agent to build a self-hosted Mihomo subscription system: per-app routing, fixed exits for identity traffic, a landing chain behind a front hop, and automatic rebuilds on GitHub Actions.
 
 ## What is in here

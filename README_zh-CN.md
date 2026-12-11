@@ -12,12 +12,12 @@
 
 ## 安装
 
-把这个仓库复制到你的 Muse 自定义 skill 文件夹，命名为 `mihomo_v2_routing`：
+把这个仓库复制到你的 Muse 自定义 skill 文件夹，命名为 `mihomo_routing`：
 
 ```bash
-mkdir -p ~/workspace/custom-skills/mihomo_v2_routing
-cp SKILL.md skill.yaml ~/workspace/custom-skills/mihomo_v2_routing/
-cp -r references ~/workspace/custom-skills/mihomo_v2_routing/
+mkdir -p ~/workspace/custom-skills/mihomo_routing
+cp SKILL.md skill.yaml ~/workspace/custom-skills/mihomo_routing/
+cp -r references ~/workspace/custom-skills/mihomo_routing/
 ```
 
 然后让 Muse 搜索它，比如搜 "mihomo subscription"，按 skill 的步骤在你自己的仓库里搭建这套系统。

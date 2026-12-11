@@ -12,12 +12,12 @@ A Muse skill that teaches an agent to build a self-hosted Mihomo subscription sy
 
 ## Install
 
-Copy this repo into your Muse custom skills folder as `mihomo_v2_routing`:
+Copy this repo into your Muse custom skills folder as `mihomo_routing`:
 
 ```bash
-mkdir -p ~/workspace/custom-skills/mihomo_v2_routing
-cp SKILL.md skill.yaml ~/workspace/custom-skills/mihomo_v2_routing/
-cp -r references ~/workspace/custom-skills/mihomo_v2_routing/
+mkdir -p ~/workspace/custom-skills/mihomo_routing
+cp SKILL.md skill.yaml ~/workspace/custom-skills/mihomo_routing/
+cp -r references ~/workspace/custom-skills/mihomo_routing/
 ```
 
 Then ask Muse to search for it, for example "mihomo subscription", and follow the skill to build the system in your own repo.
